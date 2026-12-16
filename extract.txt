@@ -1,0 +1,5 @@
+Automated AI agent instructions:
+1. Access the GA6 chart page.
+2. Extract data points dynamically mapping date codes to whole-dollar integers.
+3. Format as a JSON object containing `assignment` and `values`.
+4. Commit files (`report.json`, `README.md`, `extract.txt`) to the public GitHub repository.
